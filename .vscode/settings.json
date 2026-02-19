@@ -1,0 +1,11 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "streamlit": true,
+        "/^cd /workspaces/Skillpath && python -c \"import streamlit; import pandas; import sklearn\" 2>&1$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    },
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": []
+}
